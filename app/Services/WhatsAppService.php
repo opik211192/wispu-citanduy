@@ -26,7 +26,7 @@ class WhatsAppService
 public function sendMessage($phone, $message)
 {
     $response = Http::asJson()->post(
-        'https://api.watzap.id/v1/send_message',
+        'https://api.pingmoji.com/v1/send_message',
         [
             'api_key' => $this->apiKey,
             'number_key' => $this->numberKey,
